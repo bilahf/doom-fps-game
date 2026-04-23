@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tactical FPS - Industrial Training</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <!-- Crosshair -->
+        <div id="crosshair"></div>
+
+        <!-- HUD -->
+        <div id="hud">
+            <div class="hud-item">HEALTH: <span id="health">100</span>%</div>
+            <div class="hud-item">AMMO: <span id="ammo">30</span> / <span id="ammo-max">30</span></div>
+            <div class="hud-item">TARGETS: <span id="enemies-count">5</span></div>
+        </div>
+
+        <!-- Start Screen -->
+        <div id="start-screen" class="overlay">
+            <h1>TACTICAL FPS</h1>
+            <p>Industrial Military Facility</p>
+            <p class="controls-hint">WASD to Move | Mouse to Look | Click to Shoot</p>
+            <button id="play-button">BEGIN MISSION</button>
+        </div>
+
+        <!-- Game Over Screen -->
+        <div id="game-over-screen" class="overlay hidden">
+            <h1>MISSION FAILED</h1>
+            <p>Casualty Reported. Restart training?</p>
+            <button class="restart-button">RESTART</button>
+        </div>
+
+        <!-- Victory Screen -->
+        <div id="victory-screen" class="overlay hidden">
+            <h1>MISSION ACCOMPLISHED</h1>
+            <p>All hostiles neutralized.</p>
+            <button class="restart-button">PLAY AGAIN</button>
+        </div>
+    </div>
+
+    <!-- Three.js Library -->
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+            }
+        }
+    </script>
+    <script type="module" src="script.js"></script>
+</body>
+</html>
